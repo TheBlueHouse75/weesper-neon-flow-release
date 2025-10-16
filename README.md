@@ -11,7 +11,9 @@ This repository hosts **public releases and automatic updates** for [Weesper Neo
 Visit the [Releases page](https://github.com/TheBlueHouse75/weesper-neon-flow-release/releases) to download the latest version:
 
 - **macOS** (Universal - Intel & Apple Silicon): `Weesper-Neon-Flow-{version}-macOS-universal.dmg`
+  - Example: `Weesper-Neon-Flow-1.2.4-macOS-universal.dmg`
 - **Windows** (x64): `Weesper-Neon-Flow-{version}-Windows-x64.msi`
+  - Example: `Weesper-Neon-Flow-1.2.4-Windows-x64.msi`
 
 ---
 
