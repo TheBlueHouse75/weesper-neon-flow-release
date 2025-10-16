@@ -1,6 +1,6 @@
 # Weesper Neon Flow - Public Releases
 
-This repository hosts **public releases and automatic updates** for [Weesper Neon Flow](https://weesper.com), a powerful dictation and text insertion application for macOS and Windows.
+This repository hosts **public releases and automatic updates** for [Weesper Neon Flow](https://weesperneonflow.ai/), a powerful dictation and text insertion application for macOS and Windows.
 
 > **Note:** This is a **releases-only** repository. The source code is maintained in a private repository.
 
@@ -63,8 +63,8 @@ Copyright © 2025 Weesper Neon Flow. All rights reserved.
 ## 🐛 Bug Reports & Support
 
 For bug reports, feature requests, or support:
-- Visit [weesper.com/support](https://weesper.com/support)
-- Email: support@weesper.com
+- Visit [weesperneonflow.ai](https://weesperneonflow.ai/)
+- Email: support@weesperneonflow.ai
 
 ---
 
